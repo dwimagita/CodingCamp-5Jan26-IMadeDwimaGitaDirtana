@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List - Yama</title>
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <!-- Header Content -->
+    <header>
+        <h1 class="text font-bold text-2xl">Todo List Website - Dwima</h1>
+    </header>
+
+    <!-- Main Content -->
+    <main class="border rounded p-4 bg-blue-100">
+        <!-- Form Section -->
+        <section>
+            <form>
+                <!-- Todo Input -->
+                <input
+                    class="border rounded p-2"
+                    type="text"
+                    id="todo-input"
+                    placeholder="Enter a new todo item"
+                >
+
+                <!-- Date Input -->
+                <input
+                    class="border rounded p-2"
+                    type="date"
+                    id="todo-date"
+                >
+            </form>
+
+            <!-- Add Button -->
+            <button
+                onclick="addTodo()"
+                class="bg-blue-500 hover:bg-blue-700 text-white font-bold mt-2 py-2 px-4 rounded"
+                type="button"
+            >
+                Add Todo
+            </button>
+        </section>
+
+        <!-- Action Section -->
+        <section class="flex pt-2 justify-between">
+            <!-- Clear All Button -->
+            <button
+                onclick="removeAllTodo()"
+                class="border rounded p-2 bg-red-500 text-white"
+            >
+                Clear All Todos
+            </button>
+
+            <!-- Filter Dropdown -->
+            <select
+                onchange="filterTodo(this.value)"
+                class="border rounded p-2 bg-blue-500 text-white"
+            >
+                <option value="all">All Todos</option>
+                <option value="today">Today</option>
+            </select>
+        </section>
+
+        <!-- Todo List Section -->
+        <section class="pt-2">
+            <header>
+                <h1 class="text-2xl font-semibold">List of Todos</h1>
+            </header>
+
+            <ul class="pt-2" id="todo-list">
+                <li>No todos available</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer Content -->
+    <footer>
+        <p class="text-center pt-4">© 2026 Dwima's Todo List</p>
+    </footer>
+
+    <!-- JS External -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
